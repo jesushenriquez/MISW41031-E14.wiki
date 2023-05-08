@@ -22,5 +22,6 @@
 | Kraken             | Contras       | 
 | ------------------ | ------------- |
 |                    | Es un poco más lento: La ejecución de las pruebas puede tardar un poco más de tiempo. |
+|                    | Tiene una curva de aprendizaje más empinada que Cypress.                              |
 
                  
