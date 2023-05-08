@@ -8,7 +8,9 @@
 | Cypress            | Contras       | 
 | ------------------ | ------------- |
 |                    | Hay escenarios dónde puede cambiar las condiciones de la interfaz gráfica muy fácil y esto daña las pruebas. |
-|                    |               |
+|                    | No es compatible con navegadores antiguos.             |
+|                    | No ofrece soporte para pruebas de carga o de estrés.   |
+|                    | No es compatible con pruebas de aplicaciones móviles.  |
 
 
 | Kraken            | Ventajas       |
