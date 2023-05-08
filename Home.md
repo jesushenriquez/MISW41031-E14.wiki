@@ -14,12 +14,13 @@
 | Kraken            | Ventajas       |
 | ----------------- | -------------- |
 |                   | La sintaxis del lenguaje de programación es fácil de dominar.       |
-|                   |  Ofrece una amplia compatibilidad con navegadores y dispositivos móviles.             |  
+|                   |  Ofrece una amplia compatibilidad con navegadores y dispositivos móviles.             |
+|                   | Proporciona una amplia gama de funcionalidades para realizar pruebas, incluyendo pruebas de carga, pruebas de estrés, y pruebas de integración.        |
 |                   |                |
 
 
 | Kraken             | Contras       | 
 | ------------------ | ------------- |
 |                    | Es un poco más lento: La ejecución de las pruebas puede tardar un poco más de tiempo. |
-|                    | Proporciona una amplia gama de funcionalidades para realizar pruebas, incluyendo pruebas de carga, pruebas de estrés, y pruebas de integración.         |
+
                  
