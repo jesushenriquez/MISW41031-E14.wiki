@@ -2,7 +2,8 @@
 | ----------------- | ----------- |
 |                   | Es rápido: Tiene una alta velocidad de ejecución de las pruebas.       |
 |                   | La sintaxis del lenguaje de programación es fácil de dominar           |
-|                   |             |
+|                   | Tiene una interfaz de usuario intuitiva y fácil de usar.               |
+|                   | Es fácil de instalar y configurar.                                     |
 
 
 | Cypress            | Contras       | 
