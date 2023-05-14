@@ -39,6 +39,16 @@
 |                    | Issue 6: Registrar-y-publicar-una-nueva-pagina - 6 https://github.com/jesushenriquez/MISW41031-E14/issues/31|
 |                    | Issue 7: Registrar-y-publicar-una-nueva-pagina - 7 https://github.com/jesushenriquez/MISW41031-E14/issues/32|
 |                    | Issue 8: Registrar-y-publicar-una-nueva-pagina - 8 https://github.com/jesushenriquez/MISW41031-E14/issues/33|
+|                    | Issue 9: Registrar-y-publicar-una-nueva-pagina - 9 https://github.com/jesushenriquez/MISW41031-E14/issues/34|
+|                    | Issue 10: Registrar-y-publicar-una-nueva-pagina - 10 https://github.com/jesushenriquez/MISW41031-E14/issues/35|
+|                    | Issue 11: Registrar-y-Publicar-un-nuevo-Post - 11 https://github.com/jesushenriquez/MISW41031-E14/issues/36|
+|                    | Issue 12: Registrar-y-Publicar-un-nuevo-Post - 12 https://github.com/jesushenriquez/MISW41031-E14/issues/37|
+|                    | Issue 13: Registrar-y-Publicar-un-nuevo-Post - 13 https://github.com/jesushenriquez/MISW41031-E14/issues/38|
+|                    | Issue 14: Registrar-y-Publicar-un-nuevo-Post - 14 https://github.com/jesushenriquez/MISW41031-E14/issues/39|
+
+
+
+
 
 
 
