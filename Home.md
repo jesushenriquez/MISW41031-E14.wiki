@@ -31,8 +31,8 @@
 
 | Diferencias visuales| 
 | ------------------ | ------------- |
-|  Issue 1           | XXXXXXXXXX    |
-|                    | XXXXXXXXXX    |
-|                    | XXXXXXXXXX    |
+|                    |  Issue 1      |
+|                    |  Issue 2      |
+|                    |  Issue 3      |
 
                  
