@@ -35,6 +35,9 @@
 |                    | Issue 2: Crear-un-nuevo-miembro-desde-el-panel-de-members - 2 https://github.com/jesushenriquez/MISW41031-E14/issues/27                         |
 |                    | Issue 3: Crear-un-nuevo-miembro-desde-el-panel-de-members - 3 https://github.com/jesushenriquez/MISW41031-E14/issues/28                              |
 |                    | Issue 4: Crear-un-nuevo-miembro-desde-el-panel-de-members-sin-usar-el-campo-nota - 4 https://github.com/jesushenriquez/MISW41031-E14/issues/29                             |
+|                    | Issue 5: Crear-un-nuevo-miembro-desde-el-panel-de-members-sin-usar-el-campo-nota - 5 https://github.com/jesushenriquez/MISW41031-E14/issues/30|
+|                    | Issue 6: Registrar-y-publicar-una-nueva-pagina - 6 https://github.com/jesushenriquez/MISW41031-E14/issues/31|
+|                    | Issue 7: Registrar-y-publicar-una-nueva-pagina - 7 https://github.com/jesushenriquez/MISW41031-E14/issues/32|
 
 
                  
