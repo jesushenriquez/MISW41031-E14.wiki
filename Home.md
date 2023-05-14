@@ -29,10 +29,12 @@
 |                    | No ofrece una interfaz de usuario tan intuitiva como Cypress.                         |
 
 
-| Diferencias visuales| 
+| Resemble           | Issues        | 
 | ------------------ | ------------- |
-|                    |  Issue 1      |
-|                    |  Issue 2      |
-|                    |  Issue 3      |
+|                    | Issue1: Crear-un-nuevo-miembro-desde-el-panel-de-members  https://github.com/jesushenriquez/MISW41031-E14/issues/26 |
+|                    | Issue 2:                              |
+|                    | Issue 3:                              |
+
+
 
                  
