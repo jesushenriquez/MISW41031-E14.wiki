@@ -38,6 +38,8 @@
 |                    | Issue 5: Crear-un-nuevo-miembro-desde-el-panel-de-members-sin-usar-el-campo-nota - 5 https://github.com/jesushenriquez/MISW41031-E14/issues/30|
 |                    | Issue 6: Registrar-y-publicar-una-nueva-pagina - 6 https://github.com/jesushenriquez/MISW41031-E14/issues/31|
 |                    | Issue 7: Registrar-y-publicar-una-nueva-pagina - 7 https://github.com/jesushenriquez/MISW41031-E14/issues/32|
+|                    | Issue 8: Registrar-y-publicar-una-nueva-pagina - 8 https://github.com/jesushenriquez/MISW41031-E14/issues/33|
+
 
 
                  
