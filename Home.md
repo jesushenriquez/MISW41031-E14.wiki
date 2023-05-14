@@ -28,4 +28,11 @@
 |                    | Tiene una curva de aprendizaje más empinada que Cypress.                              |
 |                    | No ofrece una interfaz de usuario tan intuitiva como Cypress.                         |
 
+
+| Diferencias visuales| 
+| ------------------ | ------------- |
+|  Issue 1           | XXXXXXXXXX    |
+|                    | XXXXXXXXXX    |
+|                    | XXXXXXXXXX    |
+
                  
