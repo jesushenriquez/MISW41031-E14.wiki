@@ -31,9 +31,9 @@
 
 | Resemble           | Issues        | 
 | ------------------ | ------------- |
-|                    | Issue1: Crear-un-nuevo-miembro-desde-el-panel-de-members  https://github.com/jesushenriquez/MISW41031-E14/issues/26 |
-|                    | Issue 2:                              |
-|                    | Issue 3:                              |
+|                    | Issue1: Crear-un-nuevo-miembro-desde-el-panel-de-members - 1   https://github.com/jesushenriquez/MISW41031-E14/issues/26 |
+|                    | Issue 2: Crear-un-nuevo-miembro-desde-el-panel-de-members - 2 https://github.com/jesushenriquez/MISW41031-E14/issues/27                         |
+|                    | Issue 3: Crear-un-nuevo-miembro-desde-el-panel-de-members - 3 https://github.com/jesushenriquez/MISW41031-E14/issues/28                              |
 
 
 
