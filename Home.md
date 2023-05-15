@@ -46,6 +46,9 @@
 |                    | Issue 13: Registrar-y-Publicar-un-nuevo-Post - 13 https://github.com/jesushenriquez/MISW41031-E14/issues/38|
 |                    | Issue 14: Registrar-y-Publicar-un-nuevo-Post - 14 https://github.com/jesushenriquez/MISW41031-E14/issues/39|
 |                    | Issue 15: Iniciar-sesión-en-el-dashboard-administrativo-con-un-email-y-password-existente-y-válidos - 15  https://github.com/jesushenriquez/MISW41031-E14/issues/41|
+|                    | Issue 16: Iniciar-sesión-en-el-dashboard-administrativo-con-un-email-y-password-existente-y-válidos - 16 https://github.com/jesushenriquez/MISW41031-E14/issues/42 |
+|                    | Issue 17: Iniciar-sesión-en-el-dashboard-administrativo-con-un-email-y-password-existente-y-válidos - 17 https://github.com/jesushenriquez/MISW41031-E14/issues/43 |
+|                    | Issue 18: Intento-de-inicio-de-sesion-fallido - 18 https://github.com/jesushenriquez/MISW41031-E14/issues/43 |
 
 
 
